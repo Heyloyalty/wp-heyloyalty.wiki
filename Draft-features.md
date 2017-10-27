@@ -1,9 +1,9 @@
-##Description
-Wordpress plugin that integrates Woocommerce with Heyloyalty email platform for sending out emails and sms. It takes wordpress memberdata and synchronize to Heyloyalty, when a buyer in Woocommerce makes a purchase it creates a wordpress user and synchronize user data to a Heyloyalty list, if the user checks "yes to newsletter" at checkout it passes also permission to send additional promotion and offers.
+## Description
+Wordpress plugin that integrates Woocommerce with Heyloyalty email platform for sending out emails and sms. It takes wordpress memberdata and synchronize to Heyloyalty, when a buyer in Woocommerce makes a purchase it creates a wordpress user and synchronize user data to a Heyloyalty list, if the user checks "yes to newsletter" at checkout it passes also permission to send additional promotion and offers.  
 
-##Features
+## Features  
 
-###User data
+### User data
 *First name
 *Last name
 *Adress
@@ -37,8 +37,13 @@ Wordpress plugin that integrates Woocommerce with Heyloyalty email platform for 
 *Bonus point
 *Bonus amount
 *Bonus rate
-*Bonus nextstep
-###Abandonbasket
-###Productfeeds
-###Transactionel mails
-###Initial synchronization of users
+*Bonus nextstep  
+
+### Abandonbasket  
+
+### Productfeeds  
+
+### Transactionel mails  
+
+### Initial synchronization of users  
+
