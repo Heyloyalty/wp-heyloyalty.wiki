@@ -44,7 +44,7 @@ It takes Wordpress memberdata and synchronize to Heyloyalty, when a buyer in Woo
 
 ### Productfeeds  
 
-### Transactionel mails  
+### Transactional mails  
 
 ### Initial synchronization of users  
 
