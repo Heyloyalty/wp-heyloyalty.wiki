@@ -57,4 +57,5 @@ Login directly from plugin to heyloyalty
 
 ### webhook from Heyloyalty to WooCommerce
 When setting up your Heyloyalty plugin, make sure to set up the webhook on your Heyloyalty list.
-Add the following URL, with your domain in the specific place: http://YOURDOMAIN/wp-content/hl-webhooks.php
+Add the following URL, with your domain in the specific place: 
+http://YOURDOMAIN/wp-content/hl-webhooks.php
