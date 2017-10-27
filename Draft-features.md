@@ -33,7 +33,7 @@ It takes Wordpress memberdata and synchronize to Heyloyalty, when a buyer in Woo
 * Last site visit
 * Total site visits last 30 days
 * Total site visits last year
-* Rabatkode
+* Discount code
 * Bonus type/name/level
 * Bonus point
 * Bonus amount
