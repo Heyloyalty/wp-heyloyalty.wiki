@@ -40,11 +40,15 @@ It takes Wordpress memberdata and synchronize to Heyloyalty, when a buyer in Woo
 * Bonus rate
 * Bonus nextstep  
 
-### Abandonbasket  
+### Abandonedbasket  
+If a known buyer visit your site puts products into the cart and leaves without buying, it triggers an event that sends out an email with does products in and a link to buy them. 
 
 ### Productfeeds  
+Makes products available in Heyloaylty to put into emails. 
 
 ### Transactional mails  
+Send invoices, notifications to buyers.
 
 ### Initial synchronization of users  
+Sync all users inti Heyloyalty when you first install the plugin.
 
