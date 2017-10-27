@@ -50,5 +50,8 @@ Makes products available in Heyloaylty to put into emails.
 Send invoices, notifications to buyers.
 
 ### Initial synchronization of users  
-Sync all users inti Heyloyalty when you first install the plugin.
+Sync all users inti Heyloyalty when you first install the plugin.  
+
+### Autologin  
+Login directly from plugin to heyloyalty
 
