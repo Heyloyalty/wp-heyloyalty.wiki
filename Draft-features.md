@@ -59,5 +59,7 @@ Login directly from plugin to heyloyalty
 #### Unsubscribe and Update
 When setting up your Heyloyalty plugin, make sure to set up the webhook on your Heyloyalty list.
 Add the following URL, with your domain in the specific place:
-<br/> !!If using plain permalinks :  http://YOURDOMAIN/?rest_route=/wp-heyloyalty/member
+<br/>
+<br/> <b>!!If using plain permalinks :</b>  http://YOURDOMAIN/?rest_route=/wp-heyloyalty/member
+<br/>
 <br/> For the rest use this : http://YOURDOMAIN/wp-json/wp-heyloyalty/member
