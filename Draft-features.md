@@ -56,6 +56,8 @@ Sync all users inti Heyloyalty when you first install the plugin.
 Login directly from plugin to heyloyalty
 
 ### webhook from Heyloyalty to WooCommerce
+### Unsubscribe and Update
 When setting up your Heyloyalty plugin, make sure to set up the webhook on your Heyloyalty list.
-Add the following URL, with your domain in the specific place: 
-<br/>http://YOURDOMAIN/wp-content/hl-webhooks.php
+Add the following URL, with your domain in the specific place:
+<br/> !!If using plain permalinks :  http://YOURDOMAIN/?rest_api=/wp-heyloyalty/member
+<br/> For the rest use this : http://YOURDOMAIN/wp-json/wp-heyloyalty/member
